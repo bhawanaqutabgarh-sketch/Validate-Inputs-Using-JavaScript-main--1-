@@ -1,0 +1,71 @@
+/* Basic styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #2cd681;
+  padding: 20px;
+}
+
+.container {
+  max-width: 450px;
+  margin: auto;
+  background: rgb(56, 144, 216);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: none;
+  height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  color: rgb(212, 22, 22);
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+button:hover {
+  background: #218838;
+}
+
+.error-message {
+  color: red;
+  font-size: 13px;
+  height: 16px;
+}
+
+.success-message {
+  color: green;
+  font-size: 15px;
+  text-align: center;
+  margin-top: 10px;
+}
